@@ -1,0 +1,28 @@
+# Editable install: pip install -e ./isaaclab_u850
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isaaclab-u850"
+version = "0.1.0"
+description = "Isaac Lab UF850 pick-place task extension (gym envs + assets)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "BSD-3-Clause" }
+# Runtime deps come from the Isaac Lab / Isaac Sim conda env.
+dependencies = []
+
+[tool.setuptools]
+# Repo layout: this directory is both project root and import root ``isaaclab_u850``.
+package-dir = { "isaaclab_u850" = "." }
+# Explicit list (flat root + subpackages); ``find`` does not infer ``isaaclab_u850`` here.
+packages = [
+    "isaaclab_u850",
+    "isaaclab_u850.robots",
+    "isaaclab_u850.tasks",
+    "isaaclab_u850.tasks.pick_place",
+    "isaaclab_u850.tasks.pick_place.config",
+    "isaaclab_u850.tasks.pick_place.config.u850",
+    "isaaclab_u850.tasks.pick_place.mdp",
+]

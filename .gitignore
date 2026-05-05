@@ -1,0 +1,44 @@
+# Bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# Runtime outputs
+logs/
+outputs/
+*.log
+
+# Model weights & large snapshots
+**/models/**/*.pt
+**/models/**/*.pth
+**/models/**/*.onnx
+/models/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Build
+*.egg-info/
+**/*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
